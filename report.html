@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Reports</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📊 Expense Reports</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="add.html">Add Expense</a>
+      <a href="report.html">Reports</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Expense History</h2>
+      <table id="expenseTable">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Amount</th>
+            <th>Category</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="summary">
+      <h2>Summary</h2>
+      <p id="totalExpense">Total: $0</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Expense Tracker</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
